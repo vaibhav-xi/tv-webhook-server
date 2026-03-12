@@ -1,0 +1,25 @@
+{
+  "name": "tv-webhook-server",
+  "version": "1.0.0",
+  "description": "Trading View WebHook Sever and TCP for MT5",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vaibhav-xi/tv-webhook-server.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/vaibhav-xi/tv-webhook-server/issues"
+  },
+  "homepage": "https://github.com/vaibhav-xi/tv-webhook-server#readme",
+  "dependencies": {
+    "better-sqlite3": "^12.6.2",
+    "fastify": "^5.8.2"
+  }
+}
